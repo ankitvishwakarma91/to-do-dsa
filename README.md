@@ -204,6 +204,7 @@
 | [0486-predict-the-winner](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1390-four-divisors](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1390-four-divisors) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -342,6 +343,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2427-number-of-common-factors) |
@@ -364,11 +366,13 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
 | [2427-number-of-common-factors](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2427-number-of-common-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
 | [2427-number-of-common-factors](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2427-number-of-common-factors) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Primality Test
@@ -401,6 +405,7 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -426,6 +431,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Tree
 |  |
@@ -490,4 +496,12 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1352-product-of-the-last-k-numbers) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
