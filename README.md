@@ -23,6 +23,7 @@
 | [0835-image-overlap](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0835-image-overlap) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0877-stone-game) |
+| [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1386-cinema-seat-allocation) |
@@ -68,6 +69,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -102,6 +104,7 @@
 | [0678-valid-parenthesis-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0940-distinct-subsequences-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -159,6 +162,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
@@ -167,6 +171,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0102-binary-tree-level-order-traversal) |
 | [0200-number-of-islands](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0301-remove-invalid-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -257,6 +262,7 @@
 | [0219-contains-duplicate-ii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0219-contains-duplicate-ii) |
 | [0525-contiguous-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0525-contiguous-array) |
 | [0567-permutation-in-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0567-permutation-in-string) |
+| [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -472,6 +478,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Indexed Tree
 |  |
 | ------- |
