@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0011-container-with-most-water) |
 | [0152-maximum-product-subarray](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0152-maximum-product-subarray) |
 | [0200-number-of-islands](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0204-count-primes) |
@@ -245,6 +246,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0011-container-with-most-water) |
 | [0678-valid-parenthesis-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1386-cinema-seat-allocation](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1386-cinema-seat-allocation) |
@@ -408,6 +410,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0125-valid-palindrome) |
 | [0567-permutation-in-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0567-permutation-in-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
