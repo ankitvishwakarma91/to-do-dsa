@@ -39,6 +39,7 @@
 | [1929-concatenation-of-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [2301-match-substring-after-replacement](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2301-match-substring-after-replacement) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -467,10 +468,12 @@
 | [0678-valid-parenthesis-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [4054-count-shadow-pairs-i](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/4054-count-shadow-pairs-i) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [4054-count-shadow-pairs-i](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/4054-count-shadow-pairs-i) |
 ## Bracket Sequences
 |  |
