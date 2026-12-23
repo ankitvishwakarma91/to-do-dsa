@@ -115,6 +115,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -167,6 +168,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1563-stone-game-v](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1563-stone-game-v) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2262-total-appeal-of-a-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2262-total-appeal-of-a-string) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -283,6 +285,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2262-total-appeal-of-a-string](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2301-match-substring-after-replacement) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
