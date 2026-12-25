@@ -178,6 +178,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/3310-remove-methods-from-project) |
@@ -187,6 +188,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0102-binary-tree-level-order-traversal) |
 | [0200-number-of-islands](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/2328-number-of-increasing-paths-in-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/3310-remove-methods-from-project) |
@@ -223,6 +225,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1201-ugly-number-iii) |
@@ -362,6 +365,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/1386-cinema-seat-allocation) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/ankitvishwakarma91/to-do-dsa/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
